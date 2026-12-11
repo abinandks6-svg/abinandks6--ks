@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi, I'm Abinand KS 👋</h1>
+<h1 align="center">Hi, I'm Abinand KS </h1>
 
 <h3 align="center">Electronics & Communication Engineering Student</h3>
 
@@ -9,14 +9,14 @@
 
 ---
 
-### 👨‍💻 About Me
+### About Me
 
-- 🎓 B.Tech Electronics and Communication Engineering student.
-- 🔧 Interested in Embedded Systems and Hardware-Software Integration.
-- 🤖 Exploring Artificial Intelligence and Computer Vision.
-- 💻 Learning Python and improving my programming skills.
-- 🌱 Building practical engineering projects using Raspberry Pi and IoT technologies.
-- 📍 Thrissur, Kerala, India.
+- B.Tech Electronics and Communication Engineering student.
+- Interested in Embedded Systems and Hardware-Software Integration.
+- Exploring Artificial Intelligence and Computer Vision.
+- Learning Python and improving my programming skills.
+- Building practical engineering projects using Raspberry Pi and IoT technologies.
+- Thrissur, Kerala, India.
 
 ### 🛠️ Technical Interests & Tools
 
@@ -42,7 +42,7 @@
 - VS Code
 - Arduino IDE
 
-### 🚀 Featured Projects
+### Featured Projects
 
 **1. AI-Based Assistive Hat for Visually Impaired Users**
 
@@ -63,7 +63,7 @@ An IoT project exploring remote appliance control and smart home automation usin
 
 Technologies: ESP8266, Arduino, Blynk.
 
-### 📚 Currently Learning
+### Currently Learning
 
 - Python Programming
 - Embedded Systems Development
@@ -71,7 +71,7 @@ Technologies: ESP8266, Arduino, Blynk.
 - Git and GitHub
 - Practical IoT Development
 
-### 🤝 Connect With Me
+### Connect With Me
 
 - GitHub: https://github.com/abinandks6-svg
 
