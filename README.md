@@ -18,7 +18,7 @@
 - Building practical engineering projects using Raspberry Pi and IoT technologies.
 - Thrissur, Kerala, India.
 
-### 🛠️ Technical Interests & Tools
+### Technical Interests & Tools
 
 **Programming**
 - Python
